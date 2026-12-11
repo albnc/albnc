@@ -72,12 +72,14 @@ Full list on [Google Scholar](https://scholar.google.com.br/citations?user=HI0CQ
 *MSc*
 
 - [Rodrigo Otávio Fraga Peixoto de Oliveira](http://lattes.cnpq.br/3660336154224847): *Comparing flood prediction methods to assess urban resilience: an application to public transport in Curitiba, PR*
-- [Murilo Colin da Silveira](https://lattes.cnpq.br/2158424254735233): *Implementing truck brake-efficiency loss in the SUMO traffic model*
+- [Murilo Colin da Silveira](https://lattes.cnpq.br/2158424254735233): *Development of a socio-climatic vulnerability index applied to urban mobility in Brazil*
+
+- [Lauana Rodrigues Israel](): *to be defined*
 
 *Undergraduate research*
 
-- [Fabricio de Matos](https://lattes.cnpq.br/1401504528774648): *Bus access to public facilities in Brazilian cities*
-- [Isabelly Cristine Cândido Batista](http://lattes.cnpq.br/4242646632967599): *Bus accessibility in Santa Rita do Sapucaí-MG*
+- [Luiz Henrique Nogueira dos Santos](): *Detection of Vertical Traffic Signage in Urban Environments*
+- [Eduardo Bovo Carneiro](): *to be defined*
 
 <details>
 <summary><b>Alumni</b> — 4 PhD, 14 MSc, 16 undergraduate research and 29 final-year projects</summary>
