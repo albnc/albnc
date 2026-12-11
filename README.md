@@ -3,7 +3,7 @@
 **Associate Professor at the University of São Paulo** ([USP](https://www5.usp.br/) · [EESC](https://eesc.usp.br/) · Department of Transportation Engineering)\
 AI, computer vision and digital twins for transportation
 
-[Google Scholar](https://scholar.google.com.br/citations?user=HI0CQJMAAAAJ) · [ORCID](https://orcid.org/0000-0002-0520-0621) · [Lattes](http://lattes.cnpq.br/7996696632908127) · [LinkedIn](https://www.linkedin.com/in/prof-alcunha/) · [alcunha@usp.br](mailto:alcunha@usp.br)
+[Google Scholar](https://scholar.google.com.br/citations?user=HI0CQJMAAAAJ) · [ORCID](https://orcid.org/0000-0002-0520-0621) · [Lattes](http://lattes.cnpq.br/7996696632908127) · [LinkedIn](https://www.linkedin.com/in/prof-alcunha/) 
 
 📄 **CV:** Short ([EN](https://github.com/albnc/curriculum/blob/main/pdf/ALCunha_CV-Short_EN.pdf) · [PT](https://github.com/albnc/curriculum/blob/main/pdf/ALCunha_CV-Short_PT.pdf)) · Full ([EN](https://github.com/albnc/curriculum/blob/main/pdf/ALCunha_CV-Full_EN.pdf) · [PT](https://github.com/albnc/curriculum/blob/main/pdf/ALCunha_CV-Full_PT.pdf)) · FAPESP summary ([EN](https://github.com/albnc/curriculum/blob/main/pdf/ALCunha_Sumula-FAPESP_EN.pdf) · [PT](https://github.com/albnc/curriculum/blob/main/pdf/ALCunha_Sumula-FAPESP_PT.pdf))
 
