@@ -91,8 +91,8 @@ Full list on [Google Scholar](https://scholar.google.com.br/citations?user=HI0CQ
 
 *MSc*
 
-- [Andressa Vitório Costa](http://lattes.cnpq.br/7862988333397510) (2026): *Accessibility to CREAS: An analysis of the physical and social distance of citizens in the Belo Horizonte Metropolitan Region*
-- [Maria Eduarda Saquetto Michelini](http://lattes.cnpq.br/6355612958124418) (2026): [*Who Is Left Behind in the 15-Minute City? Accessibility Poverty by Walking, Cycling, E-Bike, and Public Transport in Curitiba, Brazil*](https://doi.org/10.11606/D.18.2026.tde-14102026-103054)
+- [Andressa Vitório Costa](http://lattes.cnpq.br/7862988333397510) (2026): [*Accessibility to CREAS: An analysis of the physical and social distance of citizens in the Belo Horizonte Metropolitan Region*](https://doi.org/10.11606/D.18.2026.tde-14102026-103054)
+- [Maria Eduarda Saquetto Michelini](http://lattes.cnpq.br/6355612958124418) (2026): *Who Is Left Behind in the 15-Minute City? Accessibility Poverty by Walking, Cycling, E-Bike, and Public Transport in Curitiba, Brazil*
 - Crhistian Emilio Ribeiro (2024): [*Evaluation of deep neural networks for vehicle detection in satellite images*](https://doi.org/10.11606/D.18.2024.tde-31102024-114415)
 - [Paola Yumi Matsumoto](https://lattes.cnpq.br/6933325479741942) (2022): [*Calibration of Cellular Automata model for simulation of the traffic flow behavior in São Paulo roads*](https://doi.org/10.11606/D.18.2022.tde-18102022-103557)
 - [Helena Stein Stefani](https://lattes.cnpq.br/2263620972100266) (2021): [*Urban roadway traffic flow prediction from crowdsourced speed data*](https://doi.org/10.11606/D.18.2021.tde-22082022-091919)
